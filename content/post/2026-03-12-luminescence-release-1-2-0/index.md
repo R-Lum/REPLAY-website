@@ -160,7 +160,7 @@ and from that we can work out the corresponding channels.
 This should make life a bit easier and less error-prone in case curves were
 analysed with differing channel resolutions.
 
-## Improvements in `analyse_SAR.CWOSL()`
+## Improvements to `analyse_SAR.CWOSL()`
 
 These are a number of noteworthy changes affecting `analyse_SAR.CWOSL()` for
 the better.
@@ -219,7 +219,7 @@ of the last 18 months of work, as presented during our
 ![coverage](coverage.png "Growth of test coverage during the REPLAY project")
 
 At the start of the REPLAY project, coverage was already at 75%, which is
-already very good, compared to project of similar size. With version 0.9.25,
+already very good, compared to projects of similar size. With version 0.9.25,
 released just over a month after the start of the project, brought coverage to
 95%. By the time we released [Luminescence 1.0.0][v100], coverage was at 99.2%.
 
